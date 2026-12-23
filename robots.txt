@@ -1,0 +1,5 @@
+# ScreenMy — robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://screenmy.screenmyapp.workers.dev/sitemap.xml
